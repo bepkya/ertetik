@@ -30,9 +30,6 @@ h1 em { display: inline-block; margin-top: .08em; color: #fff1d2; font-size: .78
 .ornament b { font-size: .86rem; font-weight: 400; }
 .hero__message { color: #fff8ec; font-family: system-ui, sans-serif; font-size: clamp(.98rem, 2vw, 1.12rem); line-height: 1.8; font-weight: 300; }
 .hero__message p { margin: 5px 0; }
-.remembered-words { margin: 25px 0 0; color: #fff6e2; font-family: system-ui, sans-serif; font-size: .92rem; line-height: 1.6; }
-.remembered-words span { color: #f1ddb3; }
-.remembered-words q { color: #fff0c8; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.3rem, 3vw, 1.75rem); font-style: italic; quotes: "“" "”"; }
 .scroll-cue { display: inline-grid; width: 42px; height: 42px; place-items: center; margin-top: 30px; border: 1px solid rgba(255,245,225,.6); border-radius: 50%; color: #fff5df; font: 1.1rem system-ui; text-decoration: none; transition: background .2s ease; }
 .scroll-cue:hover, .scroll-cue:focus-visible { background: rgba(255,255,255,.18); }
 .hero__caption { position: absolute; right: 24px; bottom: 20px; color: rgba(255,247,230,.78); font: .68rem system-ui, sans-serif; letter-spacing: .15em; }
@@ -113,7 +110,6 @@ h3 { margin: 0; color: #2d3f32; font-size: clamp(1.55rem, 3vw, 2.25rem); font-we
   h1 { font-size: clamp(2.05rem, 9vw, 3.15rem); line-height: 1.25; }
   h1 em { font-size: .78em; }
   .hero__message { font-size: .92rem; }
-  .remembered-words { margin-top: 20px; font-size: .82rem; }
   .prayer { padding: 40px 10px 36px; }
   .prayer__inner { padding: 28px 17px; box-shadow: 0 16px 42px rgba(55,48,33,.16), inset 0 0 0 5px rgba(176,142,83,.1), inset 0 0 0 7px rgba(142,105,51,.22); }
   .prayer__inner::before { inset: 10px; }
