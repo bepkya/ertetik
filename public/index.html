@@ -1,12 +1,85 @@
 <!doctype html>
 <html lang="tr">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7f2e9"><meta name="description" content="Rahime Ertetik'in aziz hatırasına adanmış bir dua ve anma sayfası.">
-<title>Rahime Ertetik'in Hatırasına — Bir Dua, Bir Hatıra</title><link rel="preload" as="image" href="garden.jpg" fetchpriority="high"><link rel="stylesheet" href="styles.css">
-</head><body><main>
-<section class="hero" aria-labelledby="page-title"><img class="hero__image" src="garden.jpg" alt="Gün batımında, beyaz çiçeklerle çevrili huzurlu bir bahçe yolu" fetchpriority="high" width="1536" height="1024"><div class="hero__veil"></div><div class="hero__content">
-<p class="eyebrow"><span></span> Bir Dua, Bir Hatıra... <span></span></p><h1 id="page-title">Sevgili Anneannemiz<br><em>Rahime Ertetik'in Hatırasına</em></h1><div class="ornament" aria-hidden="true"><i></i><b>✦</b><i></i></div>
-<p class="hero__message">Güzel hatıraların ve duaların<br class="mobile-break"> kalbimizde yaşamaya devam ediyor.</p><a class="scroll-cue" href="#fatiha" aria-label="Fâtiha Suresi'ne geç">↓</a></div><span class="hero__caption" aria-hidden="true">Sevgiyle ve rahmetle</span></section>
-<section class="prayer" id="fatiha" aria-labelledby="fatiha-title"><div class="prayer__inner"><p class="section-kicker">Kalpten gelen bir dua</p><h2 id="fatiha-title">Fâtiha Suresi</h2><div class="ornament ornament--dark" aria-hidden="true"><i></i><b>✦</b><i></i></div>
-<div class="verses" lang="ar" dir="rtl" aria-label="Fâtiha Suresi'nin Arapça metni"><p>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p><p>الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ</p><p>الرَّحْمَٰنِ الرَّحِيمِ</p><p>مَالِكِ يَوْمِ الدِّينِ</p><p>إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ</p><p>اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ</p><p>صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ</p></div><p class="closing">Ruhu için bir Fâtiha...</p><span class="small-flower" aria-hidden="true">❋</span></div></section>
-</main></body></html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#263d31">
+    <meta name="description" content="Rahime Ertetik'in hatırasına adanmış bir dua ve anma sayfası.">
+    <title>Sevgili Rahime Ertetik'in Hatırasına</title>
+    <link rel="preload" as="image" href="garden.jpg" fetchpriority="high">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <img class="hero__image" src="garden.jpg" alt="Gün batımında, beyaz çiçeklerle çevrili huzurlu bir bahçe yolu" fetchpriority="high" width="1536" height="1024">
+        <div class="hero__veil"></div>
+        <div class="hero__content">
+          <p class="eyebrow"><span></span> Bir Dua, Bir Hatıra... <span></span></p>
+          <h1 id="page-title">Sevgili Rahime Ertetik'in<br><em>Hatırasına</em></h1>
+          <div class="ornament" aria-hidden="true"><i></i><b>✦</b><i></i></div>
+          <div class="hero__message">
+            <p>Güzel hatıraların ve duaların kalbimizde yaşamaya devam ediyor.</p>
+            <p>Sevgin, şefkatin ve güzel sözlerin yolumuzu aydınlatıyor.</p>
+            <p>Her duamızda, her güzel anımızda kalbimizdesin.</p>
+            <p>Özlemin içimizde, hatıran daima bizimle.</p>
+          </div>
+          <p class="remembered-words"><span>Gülümseyerek hatırladığımız o sözün:</span><br><q>Zıkkım iç!</q></p>
+          <a class="scroll-cue" href="#fatiha" aria-label="Dualar bölümüne geç">↓</a>
+        </div>
+        <span class="hero__caption" aria-hidden="true">Sevgiyle ve rahmetle</span>
+      </section>
+
+      <section class="prayer" id="fatiha" aria-labelledby="prayer-title">
+        <div class="prayer__inner">
+          <div class="page-heading">
+            <span class="page-heading__ornament" aria-hidden="true">۞</span>
+            <p class="section-kicker">Kalpten gelen bir dua</p>
+            <h2 id="prayer-title">Dualar</h2>
+            <p class="section-intro">Okumak istediğiniz sureyi seçin. Arapça metin, Türkçe okunuş ve anlamı bir arada görüntülensin.</p>
+          </div>
+
+          <nav class="surah-picker" aria-label="Sure seçimi" id="surah-picker"></nav>
+
+          <section class="reading-page" aria-labelledby="surah-title">
+            <div class="reading-page__top" aria-hidden="true"><span>❧</span><i></i><span>۞</span><i></i><span>❧</span></div>
+            <div class="reading-page__heading">
+              <p class="reading-page__meta" id="surah-meta">1. sure · 7 ayet</p>
+              <h3 id="surah-title">Fâtiha Suresi</h3>
+              <p class="reading-page__arabic-name" id="arabic-name" lang="ar" dir="rtl"></p>
+            </div>
+
+            <div class="audio-panel">
+              <div class="audio-panel__copy">
+                <span class="audio-panel__icon" aria-hidden="true">♫</span>
+                <div>
+                  <p class="audio-panel__title">Sesli dinle</p>
+                  <p class="audio-panel__caption">Mishary Rashid Alafasy · sure boyunca devam eder</p>
+                </div>
+              </div>
+              <audio id="surah-audio" controls preload="none" aria-label="Seçili sureyi sesli dinle"></audio>
+              <p class="audio-status" id="audio-status" aria-live="polite">Ses hazırlanıyor…</p>
+            </div>
+
+            <p class="reading-note">Türkçe okunuş, okumaya yardımcı bir aktarımdır; doğru telaffuz için tilaveti dinleyebilirsiniz.</p>
+            <div class="column-labels" aria-hidden="true">
+              <span>Ayet</span><span>Arapça</span><span>Türkçe okunuş</span><span>Anlamı</span>
+            </div>
+            <div class="ayah-list" id="ayah-list" aria-live="polite">
+              <p class="loading-state">Sure yükleniyor…</p>
+            </div>
+            <div class="reading-page__bottom" aria-hidden="true"><span>❧</span><i></i><span>۞</span><i></i><span>❧</span></div>
+          </section>
+
+          <p class="closing">Ruhu için bir Fâtiha…</p>
+          <div class="source-note">
+            <p>Arapça metin: <a href="https://tanzil.net" target="_blank" rel="noopener noreferrer">Tanzil</a> · Türkçe okunuş: Muhammet Abay · Türkçe meal: Rowad Tercüme Merkezi, v1.0.4 (<a href="https://quranenc.com/tr/home/api" target="_blank" rel="noopener noreferrer">QuranEnc.com</a>) · Tilavet: Mishary Rashid Alafasy (<a href="https://alquran.cloud/terms-and-conditions" target="_blank" rel="noopener noreferrer">Al Quran Cloud</a>).</p>
+            <p>Mealler, Kur’an-ı Kerim’in anlamına dair tercümelerdir. Ayet metinleri kaynağındaki biçimiyle sunulur.</p>
+          </div>
+          <span class="small-flower" aria-hidden="true">❋</span>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
